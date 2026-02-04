@@ -1,0 +1,50 @@
+{
+  "name": "recall-memory",
+  "version": "0.1.0",
+  "description": "A simple, graph-based memory system for AI agents backed by Supabase",
+  "keywords": [
+    "ai",
+    "memory",
+    "agents",
+    "supabase",
+    "knowledge",
+    "graph"
+  ],
+  "author": "Moe Abbas",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/picahq/recall"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "recall": "./bin/recall"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "skills"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "commander": "^12.1.0",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
